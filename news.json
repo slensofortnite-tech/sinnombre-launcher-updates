@@ -1,8 +1,8 @@
 {
-  "MaintenanceBanner": "",
-  "MaintenanceMessage": "",
-  "MaintenanceMode": false,
-  "MaintenanceUntilUtc": "",
+  "MaintenanceBanner": "d",
+  "MaintenanceMessage": "d",
+  "MaintenanceMode": true,
+  "MaintenanceUntilUtc": "2026-12-07T09:09:36.7183232+00:00",
   "Items": [
     {
       "Title": "Apertura de temporada sinnombre Vanilla",
