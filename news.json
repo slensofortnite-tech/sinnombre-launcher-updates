@@ -1,5 +1,8 @@
 {
-  "MaintenanceBanner": "Actualizacion pendiente",
+  "MaintenanceBanner": "",
+  "MaintenanceMessage": "",
+  "MaintenanceMode": false,
+  "MaintenanceUntilUtc": "",
   "Items": [
     {
       "Title": "Apertura de temporada sinnombre Vanilla",
@@ -10,7 +13,7 @@
       "LinkLabel": "Ir a Discord"
     },
     {
-      "Title": "Comunida y soporte en Discord",
+      "Title": "Comunidadd y soporte en Discord",
       "Date": "05/12/2026 20:52",
       "Summary": "Reportá bugs, mirá las reglas del wipe y enterate de las próximas novedades en nuestro Discord.",
       "ImageUrl": "",
