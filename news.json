@@ -19,6 +19,14 @@
       "ImageUrl": "",
       "LinkUrl": "https://rust.facepunch.com",
       "LinkLabel": "Ver web"
+    },
+    {
+      "Title": "Nuevo Diseño Grafico en el hud",
+      "Date": "07/12/2026 04:18",
+      "Summary": "Hemos aplicado una intrerfaz",
+      "ImageUrl": "",
+      "LinkUrl": "",
+      "LinkLabel": "Ver más"
     }
   ],
   "Servers": [
