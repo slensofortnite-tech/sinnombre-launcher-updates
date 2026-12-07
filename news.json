@@ -1,0 +1,137 @@
+{
+  "MaintenanceBanner": "",
+  "Items": [
+    {
+      "Title": "Apertura de temporada sinnombre Vanilla",
+      "Date": "05/12/2026 20:52",
+      "Summary": "Experiencia Rust Vanilla pura (v2275), mapa procedural 3500 (seed 11681) y conexión directa desde el launcher.",
+      "ImageUrl": "",
+      "LinkUrl": "https://discord.com",
+      "LinkLabel": "Ir a Discord"
+    },
+    {
+      "Title": "Comunidad y soporte en Discord",
+      "Date": "05/12/2026 20:52",
+      "Summary": "Reportá bugs, mirá las reglas del wipe y enterate de las próximas novedades en nuestro Discord.",
+      "ImageUrl": "",
+      "LinkUrl": "https://rust.facepunch.com",
+      "LinkLabel": "Ver web"
+    }
+  ],
+  "Servers": [
+    {
+      "Name": "sinnombre [Vanilla | v2275]",
+      "Ip": "127.0.0.1",
+      "GamePort": 28015,
+      "QueryPort": 28017,
+      "ImageUrl": "",
+      "LastWipeIso": ""
+    }
+  ],
+  "StoreUrl": "https://discord.com",
+  "StoreItems": [
+    {
+      "Title": "VIP Bronce",
+      "BadgeText": "Bronce",
+      "AccentColor": "#38BDF8",
+      "Price": "$4 USD",
+      "Description": "Ideal para arrancar el wipe sin esperas largas y darle un toque celeste a tu nombre en el chat.",
+      "ImageUrl": "",
+      "Url": "https://discord.com",
+      "Perks": [
+        "Entrás más rápido cuando el server está lleno (Cola Nivel 1)",
+        "Tu nombre en celeste con el tag [VIP] y rol exclusivo en Discord",
+        "Skinbox para cambiarle la skin a tus armas, puertas y cajas",
+        "Acceso al canal privado donde adelantamos cambios del próximo wipe"
+      ],
+      "Items": [
+        {
+          "Name": "Rifle de Asalto (AK-47)",
+          "Quantity": "x1",
+          "ImageUrl": "https://files.facepunch.com/rust/item/rifle.ak_512.png"
+        },
+        {
+          "Name": "Máscara de Metal",
+          "Quantity": "x1",
+          "ImageUrl": "https://files.facepunch.com/rust/item/metal.facemask_512.png"
+        },
+        {
+          "Name": "Pechera de Metal",
+          "Quantity": "x1",
+          "ImageUrl": "https://files.facepunch.com/rust/item/metal.plate.torso_512.png"
+        },
+        {
+          "Name": "Jeringa Médica",
+          "Quantity": "x4",
+          "ImageUrl": "https://files.facepunch.com/rust/item/syringe.medical_512.png"
+        }
+      ]
+    },
+    {
+      "Title": "VIP Oro",
+      "BadgeText": "Oro • Favorito",
+      "AccentColor": "#FBBF24",
+      "Price": "$6 USD",
+      "Description": "El elegido de la comunidad: saltás la fila en pleno día de wipe, nombre dorado y atención directa.",
+      "ImageUrl": "",
+      "Url": "https://discord.com",
+      "Perks": [
+        "Prioridad alta para no comerte cola en los primeros días del wipe",
+        "Nombre en Dorado brillante con insignia [VIP+] en el chat global",
+        "Skinbox sin límites + guardado de tus combinaciones favoritas",
+        "Tus tickets en Discord se atienden con prioridad por el staff",
+        "Podés votar el tamaño y estilo del mapa antes de cada wipe"
+      ],
+      "Items": [
+        {
+          "Name": "Señal de Suministros",
+          "Quantity": "x1",
+          "ImageUrl": "https://files.facepunch.com/rust/item/supply.signal_512.png"
+        },
+        {
+          "Name": "Traje Hazmat",
+          "Quantity": "x1",
+          "ImageUrl": "https://files.facepunch.com/rust/item/hazmatsuit_512.png"
+        },
+        {
+          "Name": "Chatarra (Scrap)",
+          "Quantity": "x250",
+          "ImageUrl": "https://files.facepunch.com/rust/item/scrap_512.png"
+        }
+      ]
+    },
+    {
+      "Title": "VIP Élite",
+      "BadgeText": "Élite",
+      "AccentColor": "#C084FC",
+      "Price": "$9 USD",
+      "Description": "Para quienes bancan el server al 100%: máxima prioridad siempre, color violeta único y voz en las decisiones.",
+      "ImageUrl": "",
+      "Url": "https://discord.com",
+      "Perks": [
+        "Pasás primero que todos en la cola, incluso en hora pico",
+        "Nombre en Violeta y tag [Élite] en el chat + rol especial en Discord",
+        "Todas las funciones del Skinbox abiertas con acceso completo",
+        "Voz directa en votaciones de seed, horarios y eventos del server",
+        "Agradecimiento especial como patrocinador mensual del host"
+      ],
+      "Items": [
+        {
+          "Name": "Carga Explosiva (C4)",
+          "Quantity": "x2",
+          "ImageUrl": "https://files.facepunch.com/rust/item/explosive.timed_512.png"
+        },
+        {
+          "Name": "Rifle de Asalto (AK-47)",
+          "Quantity": "x1",
+          "ImageUrl": "https://files.facepunch.com/rust/item/rifle.ak_512.png"
+        },
+        {
+          "Name": "Señal de Suministros",
+          "Quantity": "x1",
+          "ImageUrl": "https://files.facepunch.com/rust/item/supply.signal_512.png"
+        }
+      ]
+    }
+  ]
+}
